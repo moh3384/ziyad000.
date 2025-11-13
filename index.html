@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مستشفى الأسنان والتجميل </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- شريط التنقّل -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#"> smileline</a>
+      <nav class="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#services">الخدمات</a>
+        <a href="#doctors">أطبائنا</a>
+        <a href="#contact">تواصل معنا</a>
+        <button id="bookBtn" class="btn-primary">احجز موعد</button>
+      </nav>
+
+      <!-- أيقونة للقائمة في الجوال -->
+      <button id="navToggle" class="nav-toggle" aria-label="قائمة">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- هيرو -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>ابتسامة صحية — وثقة متجددة</h1>
+        <p>نقدم خدمات طب الأسنان والتجميل بأحدث التقنيات وفريق طبي متخصص. احجز موعدك عبر الإنترنت بسهولة.</p>
+        <div class="hero-cta">
+          <button id="bookBtn2" class="btn-primary">احجز الآن</button>
+          <a href="#services" class="btn-outline">اطّلع على خدماتنا</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <!-- صورة توضيحية; يمكنك استبدالها بصورة حقيقية -->
+        <img src="imgsmile.jfif" alt="طبيبة أسنان" />
+      </div>
+    </div>
+  </section>
+
+  <!-- خدمات -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title">خدماتنا</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>تقويم الأسنان</h3>
+          <p>تقويم ثابت ومتحرك وتقويم شفاف (Invisalign) مع متابعة دورية.</p>
+        </article>
+        <article class="card">
+          <h3>تبييض وزراعة الأسنان</h3>
+          <p>تبييض احترافي وزراعة بأساليب حديثة مع ضمان جودة المواد.</p>
+        </article>
+        <article class="card">
+          <h3>تجميل الوجه</h3>
+          <p>تجميل بسيط (بوتوكس، فيلرز) وتنسيق الابتسامة (SMILE DESIGN).</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- أطباء -->
+  <section id="doctors" class="doctors">
+    <div class="container">
+      <h2 class="section-title">أطباؤنا</h2>
+      <div class="doctor-grid">
+        <div class="doctor">
+          <img src="imgsmile4.jfif" alt="د. سامية" />
+          <h4>د. سامية الأحمد</h4>
+          <p>أخصائية زراعة وتقويم</p>
+        </div>
+        <div class="doctor">
+          <img src="imgsmile2.jfif" alt="د. محمد" />
+          <h4>د. محمد الخالد</h4>
+          <p>أخصائي تجميل الأسنان</p>
+        </div>
+        <div class="doctor">
+          <img src="imgsmile3.jfif" alt="د.مراد" />
+          <h4>د. مراد</h4>
+          <p>أخصائي طب أسنان الأطفال</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- تواصل / معلومات الاتصال -->
+  <section id="contact" class="contact">
+    <div class="container contact-inner">
+      <div class="contact-info">
+        <h3>تواصل معنا</h3>
+        <p>العنوان: حي السويس - جازان</p>
+        <p>الهاتف: 00966500000000</p>
+        <p>البريد: info@dentalplus.com</p>
+        <div class="socials">
+          <a href="#" aria-label="انستقرام">Instagram</a>
+          <a href="#" aria-label="واتساب">WhatsApp</a>
+        </div>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <h4>أرسل رسالة</h4>
+        <label>
+          <input type="text" name="name" placeholder="الاسم" required />
+        </label>
+        <label>
+          <input type="email" name="email" placeholder="البريد الإلكتروني" required />
+        </label>
+        <label>
+          <textarea name="message" rows="4" placeholder="نص الرسالة" required></textarea>
+        </label>
+        <button type="submit" class="btn-primary">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 smileline جميع الحقوق محفوظة.</p>
+      <p class="small">مهند صلوي</p>
+    </div>
+  </footer>
+
+  <!-- نموذج الحجز (مودال) -->
+  <div id="bookingModal" class="modal hidden" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modalClose" class="modal-close" aria-label="إغلاق">×</button>
+      <h3>حجز موعد</h3>
+      <form id="bookingForm">
+        <label>
+          <input type="text" name="fullName" placeholder="الاسم الكامل" required />
+        </label>
+        <label>
+          <input type="tel" name="phone" placeholder="رقم الجوال" required />
+        </label>
+        <label>
+          <input type="email" name="email" placeholder="البريد الإلكتروني" />
+        </label>
+        <label>
+          <select name="service" required>
+            <option value="">اختر الخدمة</option>
+            <option>تقويم الأسنان</option>
+            <option>زراعة الأسنان</option>
+            <option>تجميل الوجه</option>
+          </select>
+        </label>
+        <label>
+          <input type="date" name="date" required />
+        </label>
+        <button type="submit" class="btn-primary">تأكيد الحجز</button>
+      </form>
+      <div id="bookingResult" class="result"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
